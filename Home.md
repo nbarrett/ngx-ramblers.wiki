@@ -1,3 +1,5 @@
+![](https://camo.githubusercontent.com/8b62ee3dd02de94e52cd184455a0e87ffc72c27847fab41bf78c4dca6e8b433b/68747470733a2f2f6e67782d72616d626c6572732e6f72672e756b2f6170692f6177732f73332f6c6f676f732f32316231653734662d663066302d346164332d396266342d3664383934656430326663642e706e67)
+
 # Welcome to the [NGX-Ramblers](https://github.com/nbarrett/ngx-ramblers) Development Roadmap!
 
 Welcome to the NGX-Ramblers development roadmap! This page outlines our planned features, ongoing work, and recently completed tasks to keep the community informed about the project's progress. NGX-Ramblers is an open-source platform for managing and sharing rambling/walking events, built with Angular and modern web technologies.
@@ -12,8 +14,8 @@ Below is the prioritized backlog for NGX-Ramblers, detailing planned features an
 
 | Feature/Task | Status | Priority | Notes |
 |--------------|--------|----------|-------|
-| Events standardisation (removal of walks hard-coded path and page) | In Progress | High | Simplifies event management and improves scalability. See [Issue #TBD](https://github.com/nbarrett/ngx-ramblers/issues). |
-| Walks Map View | Planned | High | Adds an interactive map to visualize walks. See [Issue #TBD](https://github.com/nbarrett/ngx-ramblers/issues). |
+| Events standardisation | In Progress | High | Simplifies event management where local and Ramblers data need to be managed in conjunction with each other. To simplify this, The NGX-Ramblers data model for walks and social events will be standardised to follow the schema for Ramblers Walks and Events API as [documented in the published specification](https://app.swaggerhub.com/apis-docs/abateman/Ramblers-third-parties/1.0.0#/default/get_api_volunteers_walksevents), with any additional fields stored in an extended schema.   |
+| Walks Map View | Planned | High | Adds an interactive map to visualize walks. Issue TBD``. |
 | Upgrade to Bootstrap 5 | Planned | Medium | Modernizes UI/UX with the latest Bootstrap features. |
 | moment -> Luxon conversion | Planned | Medium | Replaces deprecated moment.js with Luxon for better date handling. |
 | Instagram Feed migration | Planned | Low | Updates Instagram integration to the latest API. |
