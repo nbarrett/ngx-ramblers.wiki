@@ -15,6 +15,7 @@ Below is the prioritized backlog for NGX-Ramblers, detailing planned features an
 | Feature/Task | Status | Priority | Notes |
 |--------------|--------|----------|-------|
 | Events standardisation | In Progress | High | Simplifies event management where local and Ramblers data need to be managed in conjunction with each other. To simplify this, The NGX-Ramblers data model for walks and social events will be standardised to follow the schema for Ramblers Walks and Events API as [documented in the published specification](https://app.swaggerhub.com/apis-docs/abateman/Ramblers-third-parties/1.0.0#/default/get_api_volunteers_walksevents), with any additional fields stored in an extended schema.   |
+| Hybrid data for walks | Next | Medium | Supports needs identified by the community to allow historic event data to be imported that predates the go-live of Walks Manager. A CSV import will be offered that matches the format used in the Walks Manager event import facilty |
 | Walks Map View | Planned | High | Adds an interactive map to visualise walks. Issue TBD``. |
 | Upgrade to Bootstrap 5 | Planned | Medium | Modernises UI/UX with the latest Bootstrap features. |
 | moment -> Luxon conversion | Planned | Medium | Replaces deprecated moment.js with Luxon for better date handling. |
@@ -23,7 +24,6 @@ Below is the prioritized backlog for NGX-Ramblers, detailing planned features an
 | Support for detecting and viewing Brevo unsubscribes | Planned | Low | Improves email subscription management. |
 | Ensure lists are fully subscribed before emails are sent out | Planned | Medium | Prevents premature email sends. |
 | Create Migration facility for Ramblerswebs sites | Planned | High | Enables migration of Ramblerswebs sites to NGX-Ramblers format. |
-| Hybrid data for walks (stagwalkers requirement) | Planned | Medium | Supports stagwalkers-specific data needs. |
 
 ### Completed Tasks
 - [x] Fixed duplicate content text issue ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-04-29))
