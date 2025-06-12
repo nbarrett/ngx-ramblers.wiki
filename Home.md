@@ -1,0 +1,48 @@
+Welcome to the ngx-ramblers wiki!
+# NGX-Ramblers Development Roadmap
+
+Welcome to the NGX-Ramblers development roadmap! This page outlines our planned features, ongoing work, and recently completed tasks to keep the community informed about the project's progress. NGX-Ramblers is an open-source platform for managing and sharing rambling/walking events, built with Angular and modern web technologies.
+
+## Current Status
+
+As of June 2025, the NGX-Ramblers team is focused on standardizing event handling, enhancing user experience with features like a Walks Map View, and upgrading to modern frameworks such as Bootstrap 5 and Luxon. We’ve recently completed key milestones, including upgrading to Angular 19 and migrating to free hosting.
+
+## Roadmap
+
+Below is the prioritized backlog for NGX-Ramblers, detailing planned features and technical improvements. Check out our [GitHub Projects Board](https://github.com/nbarrett/ngx-ramblers/projects) for a dynamic view of task progress.
+
+| Feature/Task | Status | Priority | Notes |
+|--------------|--------|----------|-------|
+| Events standardisation (removal of walks hard-coded path and page) | In Progress | High | Simplifies event management and improves scalability. See [Issue #TBD](https://github.com/nbarrett/ngx-ramblers/issues). |
+| Walks Map View | Planned | High | Adds an interactive map to visualize walks. See [Issue #TBD](https://github.com/nbarrett/ngx-ramblers/issues). |
+| Upgrade to Bootstrap 5 | Planned | Medium | Modernizes UI/UX with the latest Bootstrap features. |
+| moment -> Luxon conversion | Planned | Medium | Replaces deprecated moment.js with Luxon for better date handling. |
+| Instagram Feed migration | Planned | Low | Updates Instagram integration to the latest API. |
+| Support for cancelled walks | Planned | Medium | Enables management of cancelled events. |
+| Support for detecting and viewing Brevo unsubscribes | Planned | Low | Improves email subscription management. |
+| Ensure lists are fully subscribed before emails are sent out | Planned | Medium | Prevents premature email sends. |
+| Create Migration facility for Ramblerswebs sites | Planned | High | Enables migration of Ramblerswebs sites to NGX-Ramblers format. |
+| Hybrid data for walks (stagwalkers requirement) | Planned | Medium | Supports stagwalkers-specific data needs. |
+
+### Completed Tasks
+- [x] Fixed duplicate content text issue ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-04-29))
+- [x] Created migration facility for static HTML sites ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2024-11-08))
+- [x] Added support for features on local walks ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-04-10))
+- [x] Added support for assistance dogs on local walks ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-04-17))
+- [x] Imported images from Walks Manager to Local ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-04-09))
+- [x] Moved hosting from fly.io to free hosting ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2024-09-26))
+- [x] Migrated Serenity to the latest version ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-03-29))
+- [x] Migrated from osmaps.ordnancesurvey.co.uk to explore.osmaps.com ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-01-22))
+- [x] Added album bulk image resizing ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-02-26))
+- [x] Upgraded to Angular 19 ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-03-29))
+
+## How to Contribute
+
+We welcome contributions from the NGX-Ramblers community! Here’s how you can get involved:
+- **Report Issues or Suggest Features**: Use the [Issues](https://github.com/nbarrett/ngx-ramblers/issues) tab to report bugs or propose new ideas.
+- **Submit Pull Requests**: Follow our [Contributing Guidelines](https://github.com/nbarrett/ngx-ramblers/blob/main/CONTRIBUTING.md) to submit code.
+- **Join Discussions**: Share feedback or ideas in our [Discussions](https://github.com/nbarrett/ngx-ramblers/discussions) section.
+
+## Updates
+
+This roadmap is updated monthly. For real-time progress, visit our [GitHub Projects Board](https://github.com/nbarrett/ngx-ramblers/projects) or follow the [Issues](https://github.com/nbarrett/ngx-ramblers/issues) tab. Have feedback? Let us know in [Discussions](https://github.com/nbarrett/ngx-ramblers/discussions)!
