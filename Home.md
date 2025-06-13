@@ -24,7 +24,7 @@ Below is the prioritized backlog for NGX-Ramblers, detailing planned features an
 | Instagram Feed migration | Planned | Low | Updates Instagram integration to the latest API. |
 | Support for cancelled walks | Planned | Medium | Enables management of cancelled events. |
 | Support for detecting and viewing Brevo unsubscribes | Planned | Low | Improves email subscription management. |
-| Ensure lists are fully subscribed before emails are sent out | Planned | Medium | Prevents premature email sends. |
+| Ensure lists are fully subscribed before emails are sent out | Planned | Medium | Prevents emails being sent out to members that have unsubscribed or have not yet been added to email lists. |
 | Create Migration facility for Ramblerswebs sites | Planned | High | Enables migration of Ramblerswebs sites to NGX-Ramblers format. |
 
 ### Completed Tasks
