@@ -34,7 +34,7 @@ Below is the prioritized backlog for NGX-Ramblers, detailing planned features an
 - [x] Added support for assistance dogs on local walks ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-04-17))
 - [x] Imported images from Walks Manager to Local ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-04-09))
 - [x] Moved hosting from fly.io to free hosting ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2024-09-26))
-- [x] Migrated Serenity to the latest version ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-03-29))
+- [x] Migrated Serenity to the latest version ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-04-02))
 - [x] Migrated from osmaps.ordnancesurvey.co.uk to explore.osmaps.com ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-01-22))
 - [x] Added album bulk image resizing ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-02-26))
 - [x] Upgraded to Angular 19 ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-01-30))
