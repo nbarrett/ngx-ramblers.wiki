@@ -18,7 +18,7 @@ Below is the prioritized backlog for NGX-Ramblers, detailing planned features an
 |--------------|--------|----------|-------|
 | Events standardisation | In Progress | High | Simplifies event management where local and Ramblers data need to be managed in conjunction with each other. To simplify this, The NGX-Ramblers data model for walks and social events will be standardised to follow the schema for Ramblers Walks and Events API as [documented in the published specification](https://app.swaggerhub.com/apis-docs/abateman/Ramblers-third-parties/1.0.0#/default/get_api_volunteers_walksevents), with any additional fields stored in an extended schema.   |
 | Hybrid data for walks | Next | Medium | Supports needs identified by the community to allow historic event data to be imported that predates the go-live of Walks Manager. A CSV import will be offered that matches the format used in the Walks Manager event import facilty |
-| Walks Map View | Planned | High | Adds an interactive map to visualise walks. Issue TBD``. |
+| Walks Map View | Planned | High | Adds an interactive map to visualise walks. |
 | Upgrade to Bootstrap 5 | Planned | Medium | Modernises UI/UX with the latest Bootstrap features. |
 | moment -> Luxon conversion | Planned | Medium | Replaces deprecated moment.js with Luxon for better date handling. |
 | Instagram Feed migration | Planned | Low | Updates Instagram integration to the latest API. |
