@@ -4,7 +4,7 @@
 
 View real-time progress on our [GitHub Project Board: NGX-Ramblers Development Roadmap](https://github.com/users/nbarrett/projects/1/views/1).
 
-Welcome to the NGX-Ramblers development roadmap! This page outlines our planned features, ongoing work, and recently completed tasks to keep the community informed about the project's progress. NGX-Ramblers is an open-source platform for managing and sharing rambling/walking events, built with Angular and modern web technologies.
+Welcome to the NGX-Ramblers development roadmap! This page outlines our planned features, ongoing work, and recently completed tasks to keep the community informed about the project's progress. NGX-Ramblers is an open-source platform for creating group and area websites,enabling the creation, sharing and publishing of [Ramblers events](https://walks-manager.ramblers.org.uk/walks-manager), built with Angular and modern web technologies but offering a user interface that requires no technical or developer skills.
 
 ## Current Status
 
