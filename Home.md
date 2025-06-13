@@ -37,7 +37,7 @@ Below is the prioritized backlog for NGX-Ramblers, detailing planned features an
 - [x] Migrated Serenity to the latest version ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-03-29))
 - [x] Migrated from osmaps.ordnancesurvey.co.uk to explore.osmaps.com ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-01-22))
 - [x] Added album bulk image resizing ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-02-26))
-- [x] Upgraded to Angular 19 ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-03-29))
+- [x] Upgraded to Angular 19 ([Details](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2025-01-30))
 
 ## How to Contribute
 
