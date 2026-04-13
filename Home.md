@@ -15,7 +15,7 @@ NGX-Ramblers is an open-source platform for running complete Ramblers group and 
 
 Groups migrating off older platforms such as [Ramblers Webs](https://www.ramblers-webs.org.uk/) get a modern, fully featured replacement. Everything above is done through the website — no developer skills or command-line tools required.
 
-For the fuller picture and how this relates to the Ramblers HQ multi-tenant rollout discussion, see **[Platform Overview](https://www.ngx-ramblers.org.uk/how-to/technical-articles/2026-03-18-single-instance-multi-tenant-exploration/platform-overview)**.
+For the fuller picture and how this relates to the Ramblers HQ multi-tenant rollout discussion, see the **[Single-instance multi-tenant exploration](https://www.ngx-ramblers.org.uk/how-to/technical-articles/2026-03-18-single-instance-multi-tenant-exploration)** (top-level) or jump straight to the **[Platform Overview](https://www.ngx-ramblers.org.uk/how-to/technical-articles/2026-03-18-single-instance-multi-tenant-exploration/platform-overview)**.
 
 ## Documentation centre
 
