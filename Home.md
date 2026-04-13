@@ -4,14 +4,14 @@
 
 NGX-Ramblers is an open-source platform for running complete Ramblers group and area websites. Groups adopting the platform receive:
 
-- **Event management** — create, edit, and publish group walks and social events with GPS routes, map integration, and automatic syncing with Ramblers Walks Manager.
-- **Event booking** — lightweight booking system with capacity management, waitlists, and confirmation emails.
-- **Photo galleries** — album management with image upload, resizing, and gallery views.
-- **CMS pages** — flexible content management with markdown, action buttons, carousels, maps, and embedded content.
-- **Committee document management** — file uploads organised by year and document type (AGM minutes, agendas, financial statements).
-- **Member administration** — member database, role-based access, bulk import/export, and membership renewal tracking.
-- **Email** — newsletter and notification sending via Brevo, with configurable templates and sender identity.
-- **External integrations** — Ramblers Walks Manager, Meetup event publishing, Google Maps, OS Maps, Flickr.
+- **[Event management](https://www.ngx-ramblers.org.uk/how-to/committee/walks)** — create, edit, and publish group walks and [social events](https://www.ngx-ramblers.org.uk/how-to/committee/social) with GPS routes, map integration, and automatic syncing with Ramblers Walks Manager.
+- **[Event booking](https://www.ngx-ramblers.org.uk/how-to/committee/social/bookings)** — lightweight booking system with capacity management, waitlists, and confirmation emails.
+- **[Photo galleries](https://www.ngx-ramblers.org.uk/how-to/committee/images)** — album management with image upload, resizing, and gallery views.
+- **[CMS pages](https://www.ngx-ramblers.org.uk/how-to/committee/editing-content)** — flexible content management with [markdown](https://www.ngx-ramblers.org.uk/how-to/committee/learning-markdown), [action buttons](https://www.ngx-ramblers.org.uk/how-to/committee/editing-content/existing-pages/action-buttons), carousels, [maps](https://www.ngx-ramblers.org.uk/how-to/committee/editing-content/map-rows), and embedded content.
+- **[Committee document management](https://www.ngx-ramblers.org.uk/how-to/committee/editing-content/committee-documents)** — file uploads organised by year and document type (AGM minutes, agendas, financial statements).
+- **[Member administration](https://www.ngx-ramblers.org.uk/how-to/committee)** — member database, role-based access, bulk import/export, and membership renewal tracking.
+- **[Email](https://www.ngx-ramblers.org.uk/how-to/committee/email-articles)** — newsletter and notification sending via Brevo, with [configurable templates](https://www.ngx-ramblers.org.uk/how-to/committee/email-articles/configuration/brevo-templates) and sender identity.
+- **External integrations** — Ramblers Walks Manager, [Meetup event publishing](https://www.ngx-ramblers.org.uk/how-to/committee/walks/meetup-settings), [Facebook and Instagram](https://www.ngx-ramblers.org.uk/how-to/committee/configuring-social-media), Google Maps, OS Maps, Flickr.
 
 Groups migrating off older platforms such as [Ramblers Webs](https://www.ramblers-webs.org.uk/) get a modern, fully featured replacement. Everything above is done through the website — no developer skills or command-line tools required.
 
