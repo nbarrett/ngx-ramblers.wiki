@@ -1,8 +1,18 @@
-![NGX-Ramblers](https://camo.githubusercontent.com/8b62ee3dd02de94e52cd184455a0e87ffc72c27847fab41bf78c4dca6e8b433b/68747470733a2f2f6e67782d72616d626c6572732e6f72672e756b2f6170692f6177732f73332f6c6f676f732f32316231653734662d663066302d346164332d396266342d3664383934656430326663642e706e67)
+![NGX-Ramblers](https://www.ngx-ramblers.org.uk/api/aws/s3/logos/21b1e74f-f0f0-4ad3-9bf4-6d894ed02fcd.png)
 
 # NGX-Ramblers
 
-NGX-Ramblers is an open-source platform for creating Ramblers group and area websites. It wraps the [Ramblers Walks & Events API](https://walks-manager.ramblers.org.uk/walks-manager) in a full CMS with walks, events, emails, images, bookings and admin tooling — with no developer skills required to run a site.
+NGX-Ramblers is an open-source platform for running complete Ramblers group and area websites. It is a full content management system — pages, rows, fragments, images, albums, navigation, banners, forms, social media, markdown — with end-to-end operational tooling:
+
+- **Content**: CMS with page editor, albums, image resizing, shared fragments, navbar access control.
+- **Walks and events**: creation, editing, approval, CSV import/export, leader contact, GPX routes, map and location editing, two-way sync with the Ramblers Walks & Events API, Meetup publishing.
+- **Social events and bookings**: lightweight booking system, event navigation, search.
+- **Email**: Brevo-backed campaign and transactional email with mailing-list and audience management, banner configuration, archives, subscription flows.
+- **Members**: member admin, profiles, annual review, photo uploads.
+- **Integrations**: Ramblers Walks Manager, Salesforce, Instagram, Meetup, Cloudflare DNS, AWS S3, Auth0 (in progress).
+- **Operations**: per-environment backup and restore (Mongo + S3), environment creation and secrets, release notes, site migration tools, privacy/PECR compliance.
+
+All of this is usable by committee members with no developer skills.
 
 ## Living documentation
 
