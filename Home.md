@@ -2,17 +2,20 @@
 
 # NGX-Ramblers
 
-NGX-Ramblers is an open-source platform for running complete Ramblers group and area websites. It is a full content management system — pages, rows, fragments, images, albums, navigation, banners, forms, social media, markdown — with end-to-end operational tooling:
+NGX-Ramblers is an open-source **complete group website platform** — not just an email tool or an events wrapper. Groups adopting the platform receive:
 
-- **Content**: CMS with page editor, albums, image resizing, shared fragments, navbar access control.
-- **Walks and events**: creation, editing, approval, CSV import/export, leader contact, GPX routes, map and location editing, two-way sync with the Ramblers Walks & Events API, Meetup publishing.
-- **Social events and bookings**: lightweight booking system, event navigation, search.
-- **Email**: Brevo-backed campaign and transactional email with mailing-list and audience management, banner configuration, archives, subscription flows.
-- **Members**: member admin, profiles, annual review, photo uploads.
-- **Integrations**: Ramblers Walks Manager, Salesforce, Instagram, Meetup, Cloudflare DNS, AWS S3, Auth0 (in progress).
-- **Operations**: per-environment backup and restore (Mongo + S3), environment creation and secrets, release notes, site migration tools, privacy/PECR compliance.
+- **Event management** — create, edit, and publish group walks and social events with GPS routes, map integration, and automatic syncing with Ramblers Walks Manager.
+- **Event booking** — lightweight booking system with capacity management, waitlists, and confirmation emails.
+- **Photo galleries** — album management with image upload, resizing, and gallery views.
+- **CMS pages** — flexible content management with markdown, action buttons, carousels, maps, and embedded content.
+- **Committee document management** — file uploads organised by year and document type (AGM minutes, agendas, financial statements).
+- **Member administration** — member database, role-based access, bulk import/export, and membership renewal tracking.
+- **Email** — newsletter and notification sending via Brevo, with configurable templates and sender identity.
+- **External integrations** — Ramblers Walks Manager, Meetup event publishing, Google Maps, OS Maps, Flickr.
 
-All of this is usable by committee members with no developer skills.
+Groups migrating off legacy platforms such as [Ramblers Webs](https://www.ramblers-webs.org.uk/) get a modern, fully featured replacement. The NGX-Ramblers CLI includes an automated environment setup wizard that provisions a complete site — database, storage, DNS, email configuration — in minutes.
+
+For the fuller picture and how this relates to the Ramblers HQ multi-tenant rollout discussion, see **[Platform Overview](https://www.ngx-ramblers.org.uk/how-to/technical-articles/2026-03-18-single-instance-multi-tenant-exploration/platform-overview)**.
 
 ## Living documentation
 
