@@ -1,6 +1,6 @@
 # Committee Guide
 
-A curated index into the **[committee how-to](https://www.ngx-ramblers.org.uk/how-to/committee)**, which is the authoritative, always-current documentation for people running an NGX-Ramblers site. This page groups the sections by topic — follow the links to read.
+A hand-picked index into the **[committee how-to](https://www.ngx-ramblers.org.uk/how-to/committee)**, the documentation centre for people running an NGX-Ramblers site. This page groups the sections by topic — follow the links to read.
 
 ## Getting started
 

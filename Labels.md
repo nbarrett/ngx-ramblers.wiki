@@ -1,8 +1,8 @@
 # Labels & Areas
 
-Each area of the codebase is tagged with a GitHub label so open work can be sliced by domain. This page is the glossary: what the label means, where to read about that area, and how to find open issues for it.
+Each area of the codebase is tagged with a GitHub label so work can be filtered by topic. This page is the quick reference: what the label means, where to read more, and how to see the open issues for it.
 
-| Label | Scope | Canonical docs | Open issues |
+| Label | What it covers | Where to read more | Open issues |
 |---|---|---|---|
 | `backup-and-restore` | MongoDB and S3 backup, restore, environment migration | [Architecture](https://www.ngx-ramblers.org.uk/how-to/technical-articles/2026-02-11-ngx-ramblers-architecture) · [Release notes](https://www.ngx-ramblers.org.uk/how-to/committee/release-notes/2026-04-11-issue-187) | [open](https://github.com/nbarrett/ngx-ramblers/issues?q=is%3Aopen+label%3Abackup-and-restore) |
 | `cms` | Dynamic content editor, pages, rows, fragments, albums | [Editing content](https://www.ngx-ramblers.org.uk/how-to/committee/editing-content) · [Images](https://www.ngx-ramblers.org.uk/how-to/committee/images) | [open](https://github.com/nbarrett/ngx-ramblers/issues?q=is%3Aopen+label%3Acms) |

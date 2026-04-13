@@ -1,8 +1,8 @@
 # Architecture
 
-The canonical architecture documentation lives on the running platform, with full diagrams and worked examples. This page is a signpost.
+The full architecture write-up, with diagrams and worked examples, lives on the running website. This page points you to the articles to read.
 
-## Primary reference
+## Start here
 
 - **[NGX-Ramblers Architecture (2026-02-11)](https://www.ngx-ramblers.org.uk/how-to/technical-articles/2026-02-11-ngx-ramblers-architecture)** — the main architecture article with end-to-end diagrams covering request flow, data model, hosting, and external integrations.
 
